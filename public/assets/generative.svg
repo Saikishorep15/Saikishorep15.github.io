@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="900" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#19223E"/><stop offset="1" stop-color="#331B46"/></linearGradient><linearGradient id="wave" x1="201" y1="234" x2="687" y2="436" gradientUnits="userSpaceOnUse"><stop stop-color="#69EBEF"/><stop offset="1" stop-color="#C58DFF"/></linearGradient></defs>
+  <rect width="900" height="600" rx="34" fill="url(#bg)"/><circle cx="450" cy="302" r="218" fill="#8C78FF" fill-opacity=".08"/>
+  <rect x="153" y="125" width="594" height="352" rx="22" fill="#0A0F1D" fill-opacity=".55" stroke="#D6DFFF" stroke-opacity=".23"/>
+  <rect x="184" y="155" width="532" height="48" rx="12" fill="#E6F3FF" fill-opacity=".06"/><circle cx="207" cy="179" r="5" fill="#82EEE5"/><circle cx="226" cy="179" r="5" fill="#B29AFF"/><rect x="248" y="174" width="158" height="8" rx="4" fill="#C9DBF1" fill-opacity=".24"/>
+  <path d="M197 272h171m-171 26h119m-119 26h145" stroke="#E8E9FC" stroke-opacity=".24" stroke-width="8" stroke-linecap="round"/>
+  <path d="m465 345 45-59 35 38 60-80 46 58" stroke="url(#wave)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="510" cy="286" r="6" fill="#79ECF0"/><circle cx="545" cy="324" r="6" fill="#8FE3F0"/><circle cx="605" cy="244" r="6" fill="#B18DFF"/><circle cx="651" cy="302" r="6" fill="#CB9AFF"/>
+  <rect x="465" y="383" width="184" height="11" rx="5.5" fill="#E8E9FC" fill-opacity=".23"/><rect x="465" y="408" width="132" height="8" rx="4" fill="#E8E9FC" fill-opacity=".12"/>
+  <path d="M451 225h218" stroke="#E8E9FC" stroke-opacity=".09"/><text x="450" y="523" fill="#D6D5E9" font-family="Inter,sans-serif" font-size="12" letter-spacing="2" text-anchor="middle">ILLUSTRATIVE GENERATIVE AI ARTWORK</text>
+</svg>

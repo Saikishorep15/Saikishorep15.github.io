@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" fill="none">
+  <defs>
+    <linearGradient id="glass" x1="120" y1="72" x2="619" y2="483" gradientUnits="userSpaceOnUse"><stop stop-color="#75E7FF" stop-opacity=".76"/><stop offset=".48" stop-color="#7D83FF" stop-opacity=".28"/><stop offset="1" stop-color="#D678FF" stop-opacity=".6"/></linearGradient>
+    <linearGradient id="line" x1="191" y1="169" x2="578" y2="415" gradientUnits="userSpaceOnUse"><stop stop-color="#83F2FF"/><stop offset="1" stop-color="#AD7BFF"/></linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="matrix(1 220 -219 1 373 280)" gradientUnits="userSpaceOnUse"><stop stop-color="#94F4FF" stop-opacity=".32"/><stop offset="1" stop-color="#8E70FF" stop-opacity="0"/></radialGradient>
+    <filter id="blur" x="80" y="12" width="600" height="536" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="26"/></filter>
+  </defs>
+  <circle cx="380" cy="282" r="203" fill="url(#core)"/>
+  <circle cx="372" cy="281" r="154" fill="#6FE7FF" fill-opacity=".08" filter="url(#blur)"/>
+  <ellipse cx="372" cy="281" stroke="url(#line)" stroke-opacity=".62" stroke-width="1.4" rx="236" ry="78" transform="rotate(-31 372 281)"/>
+  <ellipse cx="372" cy="281" stroke="url(#line)" stroke-opacity=".4" stroke-width="1.2" rx="232" ry="87" transform="rotate(32 372 281)"/>
+  <ellipse cx="372" cy="281" stroke="#C1B5FF" stroke-opacity=".32" stroke-width="1" rx="164" ry="231"/>
+  <path d="M253 191 359 244l98-82 40 122-92 105-111-37-41-161Z" fill="url(#glass)" fill-opacity=".18" stroke="url(#line)" stroke-opacity=".7"/>
+  <path d="m253 191 152 39 52-68m-52 68 42 159m-42-159-152 83m152-83 92 44m-92-44-31 185m-90-24 90 24 83-85m-173 61 20-124m153 63 10-80m-93 41 83 39" stroke="url(#line)" stroke-opacity=".68" stroke-width="1.2"/>
+  <g fill="#A4F2FF"><circle cx="253" cy="191" r="5"/><circle cx="359" cy="244" r="5"/><circle cx="457" cy="162" r="5"/><circle cx="497" cy="284" r="5"/><circle cx="405" cy="429" r="5"/><circle cx="294" cy="392" r="5"/><circle cx="262" cy="327" r="4"/></g>
+  <circle cx="372" cy="281" r="51" fill="#0C1628" fill-opacity=".82" stroke="#C3F7FF" stroke-opacity=".9"/>
+  <circle cx="372" cy="281" r="43" fill="url(#glass)" fill-opacity=".34"/>
+  <text x="372" y="291" fill="#E8FAFF" font-family="Inter, sans-serif" font-size="26" font-weight="600" text-anchor="middle" letter-spacing="2">AI</text>
+  <g fill="#C5C6FF" fill-opacity=".9"><circle cx="147" cy="230" r="2"/><circle cx="584" cy="187" r="2.5"/><circle cx="571" cy="367" r="2"/><circle cx="201" cy="407" r="2.5"/><circle cx="462" cy="91" r="1.8"/></g>
+</svg>
