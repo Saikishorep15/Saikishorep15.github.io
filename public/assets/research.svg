@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs><linearGradient id="bg" x1="30" y1="20" x2="850" y2="590" gradientUnits="userSpaceOnUse"><stop stop-color="#11253B"/><stop offset="1" stop-color="#281D3E"/></linearGradient><linearGradient id="orb" x1="302" y1="146" x2="621" y2="449" gradientUnits="userSpaceOnUse"><stop stop-color="#82F3EC"/><stop offset="1" stop-color="#B18AFF"/></linearGradient></defs>
+  <rect width="900" height="600" rx="34" fill="url(#bg)"/><circle cx="460" cy="298" r="203" fill="#9E83FF" fill-opacity=".07"/>
+  <g stroke="#A9CBEA" stroke-opacity=".25"><path d="M160 300h128m304 0h148M460 102v64m0 264v68M265 164l48 48m294 294-48-48m1-294-48 48m-294 294 48-48"/></g>
+  <circle cx="460" cy="300" r="124" stroke="url(#orb)" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="460" cy="300" r="82" fill="#122032" fill-opacity=".74" stroke="#C4F5FF" stroke-opacity=".5"/>
+  <path d="M425 296h25l12-29 20 64 15-39 11 15h28" stroke="url(#orb)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="460" cy="300" r="9" fill="#A6F5F1"/>
+  <g fill="#B6F7F1" stroke="#143044" stroke-width="4"><circle cx="288" cy="300" r="18"/><circle cx="632" cy="300" r="18"/><circle cx="460" cy="166" r="18"/><circle cx="460" cy="434" r="18"/></g>
+  <g fill="#B79BFF" stroke="#201F43" stroke-width="4"><circle cx="313" cy="212" r="13"/><circle cx="607" cy="388" r="13"/><circle cx="607" cy="212" r="13"/><circle cx="313" cy="388" r="13"/></g>
+  <text x="460" y="522" fill="#C9D8EB" font-family="Inter,sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">RESEARCH INTERESTS • NOT A PUBLICATION</text>
+</svg>

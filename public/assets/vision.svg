@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs><linearGradient id="scene" x1="47" y1="45" x2="843" y2="566" gradientUnits="userSpaceOnUse"><stop stop-color="#102B3B"/><stop offset="1" stop-color="#241B3D"/></linearGradient><linearGradient id="box" x1="320" y1="177" x2="624" y2="464" gradientUnits="userSpaceOnUse"><stop stop-color="#76FFF0"/><stop offset="1" stop-color="#AD83FF"/></linearGradient></defs>
+  <rect width="900" height="600" rx="34" fill="url(#scene)"/><path d="M0 400c120-93 226-138 354-134 153 5 278 119 546 73v261H0V400Z" fill="#0A1623" fill-opacity=".6"/>
+  <g stroke="#82B5D3" stroke-opacity=".18"><path d="M0 125h900M0 225h900M0 325h900M0 425h900M0 525h900"/><path d="M150 0v600M300 0v600M450 0v600M600 0v600M750 0v600"/></g>
+  <path d="m119 172 72-57 71 57v133h-36v-94h-72v94h-35V172Z" fill="#8EDAE2" fill-opacity=".11" stroke="#9EEAF3" stroke-opacity=".46" stroke-width="2"/>
+  <path d="m637 170 58-43 58 43v129h-32v-85h-53v85h-31V170Z" fill="#B096FF" fill-opacity=".12" stroke="#C8B3FF" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M209 240h426" stroke="#83E7F4" stroke-opacity=".32" stroke-dasharray="6 10"/>
+  <rect x="347" y="174" width="214" height="229" rx="17" fill="#091721" fill-opacity=".67" stroke="#9FEAFF" stroke-opacity=".38"/>
+  <path d="M367 200h174v130H367z" fill="#182B38" stroke="#8EE5EE" stroke-opacity=".46"/>
+  <circle cx="454" cy="266" r="32" fill="#67F5E0" fill-opacity=".08" stroke="#8BF8EB" stroke-width="2.2"/>
+  <path d="M423 261h62M454 230v72M431 242l46 46m0-46-46 46" stroke="#8BF8EB" stroke-opacity=".55"/>
+  <path d="M401 291h102v24H401z" stroke="url(#box)" stroke-width="2.5"/><path d="M413 345h80" stroke="#D3E5F0" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/><path d="M423 364h60" stroke="#D3E5F0" stroke-opacity=".2" stroke-width="4" stroke-linecap="round"/>
+  <rect x="337" y="164" width="234" height="249" rx="23" stroke="url(#box)" stroke-width="2" stroke-dasharray="7 7" opacity=".85"/>
+  <circle cx="312" cy="343" r="5" fill="#7BF3E6"/><circle cx="590" cy="222" r="4" fill="#BC9AFF"/><circle cx="265" cy="186" r="3" fill="#A7DFFC"/>
+  <text x="450" y="490" fill="#BFD3E7" font-family="Inter,sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">OBJECT DETECTION • TRACKING • VIDEO</text>
+</svg>

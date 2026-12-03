@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" fill="none">
+  <defs><linearGradient id="bg" x1="20" y1="30" x2="860" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#122942"/><stop offset="1" stop-color="#221B40"/></linearGradient><linearGradient id="code" x1="277" y1="179" x2="644" y2="453" gradientUnits="userSpaceOnUse"><stop stop-color="#80F3EA"/><stop offset="1" stop-color="#B18DFF"/></linearGradient></defs>
+  <rect width="900" height="600" rx="34" fill="url(#bg)"/><circle cx="678" cy="145" r="189" fill="#A687FF" fill-opacity=".08"/><circle cx="194" cy="466" r="202" fill="#63E8E2" fill-opacity=".05"/>
+  <rect x="157" y="106" width="586" height="373" rx="22" fill="#080F1A" fill-opacity=".63" stroke="#CCE8FF" stroke-opacity=".22"/>
+  <path d="M157 151h586" stroke="#CCE8FF" stroke-opacity=".14"/>
+  <circle cx="186" cy="129" r="5" fill="#87E9E6"/><circle cx="205" cy="129" r="5" fill="#B796FF"/><circle cx="224" cy="129" r="5" fill="#7D9DC4"/>
+  <path d="M199 191h8m-8 39h8m-8 39h8m-8 39h8m-8 39h8m-8 39h8" stroke="#A7BDD6" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>
+  <path d="m274 207-29 28 29 28m88-56 29 28-29 28m-28-63-25 70" stroke="url(#code)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M435 207h164m-164 37h104m-104 37h190m-190 76h149m-149 37h100" stroke="#DCEBFB" stroke-opacity=".3" stroke-width="7" stroke-linecap="round"/>
+  <path d="M435 320h62m-62 76h149" stroke="#A88EFF" stroke-opacity=".66" stroke-width="7" stroke-linecap="round"/>
+  <rect x="563" y="335" width="117" height="72" rx="13" fill="#151F36" stroke="#9EDFF2" stroke-opacity=".35"/>
+  <path d="m596 370 10 10 19-24" stroke="#8CEFE7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="450" y="529" fill="#C5D8E9" font-family="Inter,sans-serif" font-size="13" letter-spacing="2" text-anchor="middle">THINK • BUILD • ITERATE</text>
+</svg>
